@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <title>ІДЗ</title>
+    
+    <link rel="stylesheet" href="style.css"> 
+</head>
+<body>
+
+    <h1> Шифр Цезаря</h1>
+    <p>Я зробила застосунок, де можна шифрувати і розшифровувати текст, використовуючи JS. Все працює через ASCII-коди та модуль 26!</p>
+
+    <label for="textInput">Введи Текст:</label>
+    <textarea id="textInput" placeholder="Введіть текст, який потрібно зашифрувати, або шифротекст для розшифрування..."></textarea>
+
+    <label for="cipherKey">Ключ (Зсув, від 1 до 25):</label>
+    <input type="number" id="cipherKey" value="3" min="1" max="25">
+
+    <div class="controls">
+        <button onclick="handleCipher('encode')">⬆️ КОДУВАННЯ (Зашифрувати)</button>
+        <button onclick="handleCipher('decode')">⬇️ ДЕКОДУВАННЯ (Розшифрувати)</button>
+    </div>
+
+    <label>Результат:</label>
+    <div id="resultOutput">Тут буде твій результат.</div>
+
+    <script src="script.js"></script>
+
+</body>
+</html>

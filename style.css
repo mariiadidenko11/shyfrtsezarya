@@ -1,0 +1,86 @@
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    max-width: 600px;
+    margin: 20px auto;
+    padding: 20px;
+    border: 1px solid #ddd;
+    border-radius: 8px;
+    background-color: #f9f9f9;
+}
+
+h1 {
+    color: #333;
+    text-align: center;
+    border-bottom: 2px solid #ccc;
+    padding-bottom: 10px;
+}
+
+p {
+    color: #666;
+    text-align: center;
+}
+
+label {
+    display: block;
+    margin-top: 15px;
+    font-weight: bold;
+    color: #555;
+}
+
+textarea, input[type="number"] {
+    width: 100%;
+    padding: 10px;
+    margin-top: 5px;
+    border: 1px solid #ccc;
+    box-sizing: border-box;
+    border-radius: 4px;
+}
+
+textarea {
+    resize: vertical;
+    min-height: 100px;
+}
+
+.controls {
+    display: flex;
+    justify-content: space-between;
+    margin-top: 20px;
+}
+
+.controls button {
+    flex-grow: 1;
+    padding: 10px 15px;
+    margin: 0 5px;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    transition: background-color 0.3s;
+    font-weight: bold;
+    color: white;
+}
+
+.controls button:first-child {
+    background-color: #007bff; /* Синій для кодування */
+}
+
+.controls button:last-child {
+    background-color: #f44336; /* Червоний для декодування */
+}
+
+.controls button:first-child:hover {
+    background-color: #0056b3;
+}
+
+.controls button:last-child:hover {
+    background-color: #d32f2f;
+}
+
+#resultOutput {
+    margin-top: 20px;
+    padding: 15px;
+    border: 2px dashed #007bff;
+    background-color: #f0f8ff;
+    min-height: 30px;
+    font-weight: bold;
+    word-wrap: break-word; 
+}
